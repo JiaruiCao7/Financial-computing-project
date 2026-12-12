@@ -1,0 +1,33 @@
+{
+  "sha256_lf": {
+    "cambrian_stock_data_origin.csv": "811ae68aef7206ab503799fd717ea50ea208fe067004d90eab088a5611f35afa",
+    "000001.SH.csv": "a529acdfa6ffabb715c37f9a25541314929507a0fd9aaa987909c7748de1cf88"
+  },
+  "development_n": 1082,
+  "evaluation_n": 78,
+  "selected_order": [
+    2,
+    1,
+    0
+  ],
+  "mean_parameters": {
+    "x1": 0.40900430732898607,
+    "ar.L1": 0.0629358767685011,
+    "ar.L2": -0.10341466446284298,
+    "sigma2": 76.82266278851093
+  },
+  "variance_parameters": {
+    "garch": {
+      "omega": 0.33838817129373233,
+      "alpha": 0.14296106613744775,
+      "beta": 0.8570389450481675,
+      "persistence": 1.000000011185615
+    },
+    "scaled_garch": {
+      "omega": 1.9005399304178467,
+      "alpha": 0.13528194265163743,
+      "beta": 0.764637334141543,
+      "persistence": 0.8999192767931804
+    }
+  }
+}
