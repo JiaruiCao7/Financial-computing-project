@@ -6,7 +6,7 @@ Both forecasts missed most of the rise. So why did getting CNY 8.01 closer on th
 
 Over 78 trading sessions, ARIMA reduced root mean squared error (RMSE) by **CNY 0.153** compared with carrying the previous close forward. When I left 9 April out of the score, that advantage fell to **CNY 0.0015**. I kept the day in the main comparison.
 
-[Read the three-page report](reports/cambricon_forecasts.pdf) · [Walk through the notebook](FC_project.ipynb) · [Check each forecast](results/forecasts.csv) · [Methods and corrections](reports/methods.md)
+[Nine-page report](reports/cambricon_forecasts.pdf) · [Read on GitHub](reports/cambricon_forecasts.md) · [Walk through the notebook](FC_project.ipynb) · [Check each forecast](results/forecasts.csv) · [Methods and corrections](reports/methods.md)
 
 ![Each bar shows the squared error saved by ARIMA relative to the previous close. The largest gain was on 9 April and the largest loss was on 16 January.](figures/gain.svg)
 
@@ -47,6 +47,8 @@ python -m fcstudy.run
 python -m fcstudy.report
 python -m pytest -q
 ```
+
+The report command redraws the two SVGs and typesets the dated [manuscript](reports/cambricon_forecasts.md) with its [saved figures](reports/figures). If you change the study, check the figures and text against the new tables before publishing. The local build uses Matplotlib’s bundled fonts by default.
 
 For an interactive run, install JupyterLab in the same environment and open [FC_project.ipynb](FC_project.ipynb). The notebook reads both CSVs directly. To check the opening example, find 2025-04-09 in [forecasts.csv](results/forecasts.csv) and [influence.csv](results/influence.csv). The latter recomputes each score with one evaluation date left out.
 
